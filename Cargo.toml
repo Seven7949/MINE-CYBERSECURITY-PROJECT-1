@@ -1,0 +1,25 @@
+[package]
+name = "cmef"
+version = "0.1.0"
+edition = "2021"
+description = "Custom Modular Exploitation Framework - A pluggable exploit framework with clean architecture"
+
+[dependencies]
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+anyhow = "1.0"
+thiserror = "1.0"
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "json"] }
+uuid = { version = "1.0", features = ["v4", "serde"] }
+bytes = "1.0"
+async-trait = "0.1"
+dashmap = "5.5"
+parking_lot = "0.12"
+log = "0.4"
+env_logger = "0.10"
+
+[[bin]]
+name = "cmef"
+path = "src/bin/main.rs"
