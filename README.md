@@ -1,5 +1,11 @@
 # MINE-CYBERSECURITY-PROJECTS
 
+![Rust](https://img.shields.io/badge/rust-stable-orange)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+![Focus](https://img.shields.io/badge/focus-offensive%20security%20research-red)
+
+> ⚠️ **Responsible-use notice.** This project is for security research and education. Use it **only** against systems you own or have explicit written authorization to test. Unauthorized access to computer systems is illegal in most jurisdictions. The author accepts no liability for misuse.
+
 This repository contains advanced cybersecurity projects and research implementations.
 
 ## Current Project: Custom Modular Exploitation Framework (CMEF)
